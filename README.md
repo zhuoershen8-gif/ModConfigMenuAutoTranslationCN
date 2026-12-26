@@ -1,0 +1,2 @@
+# ModConfigMenuAutoTranslationCN
+用于SPT自带F12模组配置菜单里每一个配置文件的自动汉化
