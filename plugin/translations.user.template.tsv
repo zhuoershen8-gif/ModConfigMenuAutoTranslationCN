@@ -1,0 +1,8 @@
+# Xymphony的BepInEx汉化 · ConfigurationManager 独立版 1.0.1 用户补充/纠错词库
+# 每行一条：kind<TAB>英文原文<TAB>中文译文；kind 为 name、section、description 或 option。
+# 原文中的 TAB、CR、LF、反斜杠写成 \t、\r、\n、\\；不要修改游戏原始文件。
+# 保存后游戏运行中通常 1-2 秒内热重载；本文件优先级高于内置词库和自动翻译草稿。
+# 示例（去掉行首 # 才会生效）：
+# name	Plugin collapsed default	插件默认折叠
+# description	Show settings	显示设置
+# option	Hide	隐藏

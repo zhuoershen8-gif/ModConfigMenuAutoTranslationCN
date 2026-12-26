@@ -1,0 +1,33 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    # Windows numeric version fields are 16-bit; keep the product's
+    # date-style version in the FileVersion/ProductVersion strings below.
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '080404b0',
+        [
+          StringStruct('CompanyName', 'Xymphony'),
+          StringStruct('FileDescription', 'Xymphony的BepInEx汉化 — ConfigurationManager独立版管理器'),
+          StringStruct('FileVersion', '1.0.261225.2'),
+          StringStruct('InternalName', 'XymphonyBepInExHan'),
+          StringStruct('LegalCopyright', 'MIT License; third-party notices included'),
+          StringStruct('OriginalFilename', 'XymphonyBepInExHan.exe'),
+          StringStruct('ProductName', 'Xymphony的BepInEx汉化'),
+          StringStruct('ProductVersion', '1.0.261225.2')
+        ]
+      )
+    ]),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])])
+  ]
+)

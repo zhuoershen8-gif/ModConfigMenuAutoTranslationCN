@@ -1,0 +1,102 @@
+english	chinese	kinds	note
+lootable container color	可搜刮容器颜色	name,description	full
+quick buy also assembles	快速购买同时组装	name,description	full
+secure containers color	安全箱颜色	name,description	full
+bleeding and fractures	流血和骨折	description	COD 模式仍会出现；bleeding 用流血，不写出血点。
+lootablecontainercolor	可搜刮容器颜色	name,description	full
+energy elements color	能源元件颜色	name,description	full
+securecontainerscolor	安全箱颜色	name,description	full
+show build cost panel	显示配装成本面板	name,description	full
+stamina never drains	耐力永不消耗	name,description	full
+energyelementscolor	能源元件颜色	name,description	full
+escape from tarkov	逃离塔科夫	*	description, name, section
+infinite hydration	无限水分	name,description	full
+use trader barters	使用商人以物易物	name,description,option	full
+extraction points	撤离点	*	description, name
+Penetration Power	穿透力	name,description,option	已审校选项；不写穿透能力/穿甲值。
+secure containers	安全箱	*	description, name, option
+armor durability	护甲耐久度	description	耐久度；勿改写耐用性。
+extraction point	撤离点	*	description, name
+infinite stamina	无限耐力	name,description	full
+reload mag speed	弹匣装填速度	name,description,option	full
+secure container	安全箱	*	description, name, option
+show trader icon	显示购自商人的物品图标	name,description	full
+trader item lock	商人物品锁定	description	商人物品锁定，不是商人锁定。
+unload mag speed	弹匣退弹速度	name,description,option	full
+flea price tags	跳蚤市场价格标签	description	正文短语；套入 Show flea price tags 也得到同一已审校结果。
+infinite energy	无限能量	name,description	full
+bodyarmorcolor	防弹衣颜色	name,description,option	full
+misfire chance	哑火概率	name,description	full
+showtradericon	显示购自商人的物品图标	name,description	full
+Medical items	医疗物品	name,description	医疗物品，不是医疗项目。
+mod dropdowns	配件下拉菜单	description	语料原句讲配件下拉菜单排序；语境同预设/改装界面。
+preset screen	预设界面	description	持枪预设/改枪预设的界面；勿译预置屏幕。
+Armor damage	护甲伤害	name,description	护甲伤害；勿与 BodyArmorColor 的防弹衣颜色混同。
+barter parts	以物易物的配件	description	需要以物易物的配件；保持“的”。
+blunt damage	钝伤	description	已审校；勿译钝器伤害或纯伤害。
+weapon parts	武器配件	description	Quick buy 不使用武器配件；parts 在此为配件。
+armor class	护甲等级	description	护甲等级；勿与 Class 1 的等级标号混写。
+attachments	配件	*	description, name
+before raid	进入战局前	description	已审校正文译法，含“进入”。
+enable flea	启用跳蚤市场	name,description	full
+flea market	跳蚤市场	*	description, name, option
+fuse arming	引信解除保险	name,description	full
+item barter	以物易物的物品	description	商人不以金钱出售时显示以物易物的物品。
+offer price	挂单价格	description	卖家挂单语境；cheapest flea offer 的 offer 却译报价，勿把全部 offer 一刀切为挂单。
+weapon mods	武器配件	*	description, name
+weapon part	武器配件	*	description, name
+Build Cost	配装费用	section	语料 section 原文为带序号标题 3. Build Cost；仅 section 用 term 以允许序号前缀。描述句另有“配装成本”，不设全库通配，避免覆盖受控异译。
+ergonomics	人体工学	*	description, name, option
+loot panel	战利品面板	description	搜刮面板语境；不要按动词译掠夺面板。
+raid timer	战局计时	description	战局计时，不译突袭计时器。
+soft armor	软质护甲	description	与“软甲钝伤减免”互为语境；勿按软件语境误译。
+stock menu	原版菜单	description	stock 在此指未装本模组的游戏原版菜单（brings back the stock menu=恢复原版菜单），不是库存/股票。裸 Stock 不入表；武器枪托、库存等其他义未经本语料审校，须人工确认。
+weapon mod	武器配件	*	description, name
+add offer	添加挂单	description	添加挂单前；不是添加报价。
+Ammo Type	弹药类型	name,description	弹药类型；RoundsColor 另译子弹颜色，两类不要混用。
+body only	仅肉体伤害	option,description,name	full
+Fire Mode	开火模式	name,description	只固定整短语；Mode 自身勿设为 term（另有通用选项 Mode）。
+Hydration	水分	name,description	EFT 生理状态=水分；禁水合作用/补水/水分值。
+inventory	库存	*	description, name, section
+magazines	弹匣	*	description, name
+mod icons	配件图标	description	语料原句：在配件图标上显示商人价格标签；勿译模组图标。
+mod slots	配件槽位	description	仅武器预设/改装界面：mod 在武器语境=配件；勿套成全模组的槽位。
+raid exit	战局退出	description	退出战局的时点，不译袭击出口。
+backpack	背包	*	description, name, section
+disabled	已禁用	*	description, option
+gun slot	枪械槽位	description	背包枪械槽位；勿译枪槽/枪位。
+in raids	战局内	description	战局文本复数用法；不涉及真实袭击。
+keybinds	快捷键	*	description, name
+Magazine	弹匣	name,description	语料 Magazine Reload Speed Multiplier=弹匣装填速度倍数；Magazine=弹匣，不译杂志；Mag 仍仅按专用短语保护。
+tooltips	提示	*	description, name
+enabled	已启用	*	description, option
+Hideout	藏身处	section,description	不译隐蔽处/庇护所/大本营。
+hotkeys	快捷键	*	description, name
+in-raid	战局内	description	带连字符的固定拼写；勿译突袭内。
+keybind	快捷键	*	description, name
+on text	开启并显示文字	option,name,description	full
+Stamina	耐力	name,description	EFT 生理条=耐力；禁体力/精力/耐力值。term 仅匹配独立词，不碰 StaminaNeverDrains 等标识符内的连写。
+tooltip	提示	*	description, name
+traders	商人	*	description, name, option
+weapons	武器	*	description, name
+armour	护甲	*	description, name
+Barter	以物易物	name,description	已审校核心词；禁用物物交换/易货/交易作为该词通用译。动词义同用。
+bosses	首领	*	description, name
+Energy	能量	name,description	仅生命体征/能量条=能量；EnergyElementsColor 的“能源元件颜色”是例外。禁精力/能源/能量值。
+Health	生命值	name,description	游戏生命值条，不译健康。
+hotkey	快捷键	*	description, name
+patron	膛内弹药	name,description,option	full
+Recoil	后坐力	description,option	已审校 option.Recoil=后坐力，描述中 recoil 同义；不译反冲/后座力。
+tarkov	塔科夫	*	description, name, section
+trader	商人	*	description, name, option
+weapon	武器	*	description, name
+armor	护甲	*	description, name
+raids	战局	*	description, name
+scavs	Scav	*	description, name, option
+stash	仓库	description	EFT stash 已审校译仓库；勿与 Hideout=藏身处混同，不译储藏室/储物箱。
+ammo	弹药	*	description, name, option
+boss	首领	*	description, name
+pmcs	PMC	*	description, name, option
+raid	战局	*	description, name
+scav	Scav	*	description, name, option
+pmc	PMC	*	description, name, option
