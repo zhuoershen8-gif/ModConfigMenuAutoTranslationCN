@@ -1,0 +1,7 @@
+# BetterBepInEx汉化 1.0.261225.2 用户补充 / 纠错词库
+# 每行一条：kind<TAB>英文原文<TAB>中文译文；kind 为 name、section、description 或 option。
+# 原文中的 Tab、CR、LF、反斜杠请写成 \t、\r、\n、\\；不要改动游戏原始文件。
+# 新增词条或纠正机翻都写在这里，下次启动游戏生效。本文件的优先级高于内置词库和自动翻译缓存。
+# 示例（去掉行首 # 才会生效）：
+# option	Enabled	启用
+# name	My Cool Setting	我的酷设置
